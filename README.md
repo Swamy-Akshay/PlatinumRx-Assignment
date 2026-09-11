@@ -1,4 +1,4 @@
-# PlatinumRx Data Analyst Assignment
+# Business Data Analysis Project
 
 ## Objective
 
